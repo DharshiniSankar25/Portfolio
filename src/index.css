@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ivory: #F3EFE6;
+  --color-mist: #DCE5ED;
+  --color-accent: #6F8EAB;
+  --color-link: #476480; /* darker accent so small text passes contrast */
+  --color-navy: #26364A;
+  --color-sand: #E6DED0;
+  --color-paper: #FAF9F6;
+  --font-serif: "DM Serif Display", Georgia, serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+section[id] { scroll-margin-top: 4.5rem; }
+body { @apply bg-ivory text-navy font-sans text-base leading-relaxed; }
+:focus-visible { outline: 2px solid var(--color-navy); outline-offset: 3px; }
+
+@utility btn { @apply inline-flex items-center gap-2 rounded-lg px-5 py-3 text-sm font-medium transition-colors; }
+
+@layer components {
+  .wrap { @apply mx-auto w-full max-w-6xl px-5 sm:px-8; }
+  .btn-primary { @apply btn bg-link text-paper hover:bg-navy; }
+  .btn-secondary { @apply btn border border-accent text-navy hover:bg-mist; }
+  .text-link { @apply inline-flex items-center gap-1.5 text-sm font-medium text-link underline-offset-4 hover:underline; }
+  .card { @apply rounded-xl border border-sand bg-paper; }
+  .tag { @apply rounded-md bg-sand/60 px-2 py-1 text-xs; }
+}
+
+.reveal { opacity: 0; transform: translateY(12px); transition: opacity .6s, transform .6s; }
+.reveal.in { opacity: 1; transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+}
