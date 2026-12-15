@@ -5,7 +5,7 @@ export default function Contact() {
   const rows = [
     ['Email', 'dharshsankar25@gmail.com', profile.email && `mailto:${profile.email}`],
     ['LinkedIn', profile.linkedin || 'https://www.linkedin.com/in/dharshini-sankar-1513b1321/', profile.linkedin],
-    ['GitHub', profile.github.replace('https://', 'https://github.com/DharshiniSankar25'), profile.github],
+    ['GitHub', profile.github, profile.github],
   ]
   return (
     <section id="contact" className="bg-paper py-20">
