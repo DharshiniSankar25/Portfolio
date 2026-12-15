@@ -9,7 +9,7 @@ export default function Hero() {
       <div>
         <p className="text-xs font-semibold tracking-[0.2em] text-link">COMPUTER SCIENCE ENGINEERING STUDENT</p>
         <h1 className="mt-5 font-serif text-5xl leading-[1.05] sm:text-6xl lg:text-7xl">Building software that solves practical problems.</h1>
-        <p className="mt-6 max-w-xl">I'm Dharshini, a Computer Science Engineering student interested in software development and building applications that turn ideas into useful products. I enjoy working across the stack, understanding how systems work, and solving problems through technology.</p>
+        <p className="mt-6 max-w-xl">I'm Dharshini S, a Computer Science Engineering student interested in software development and building applications that turn ideas into useful products. I enjoy working across the stack, understanding how systems work, and solving problems through technology.</p>
         <div className="mt-8 flex flex-wrap items-center gap-3">
           <Link className="btn-primary" to="/#projects">Explore My Work</Link>
           <a className="p-2 hover:text-link" href={profile.github} aria-label="GitHub profile" target="_blank" rel="noreferrer"><Github /></a>
