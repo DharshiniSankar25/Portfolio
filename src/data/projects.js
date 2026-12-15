@@ -19,7 +19,7 @@ export const projects = [
     type: 'Email Automation Application',
     description: 'An email automation application designed to simplify repetitive communication. It allows teachers to select preconfigured recipients, use predefined email templates and distribute generated certificates as PDF attachments.',
     features: ['Preconfigured recipient selection', 'Predefined email templates', 'Email preparation and sending', 'Template-based certificates', 'PDF attachments'],
-    tech: [], // add verified technologies
+    tech: ['Node.js','Express.js', 'Nodemailer','PDFKit','CORS'],
     github: 'https://github.com/DharshiniSankar25/Automail' + 'Automail',
     image: '',
   },
